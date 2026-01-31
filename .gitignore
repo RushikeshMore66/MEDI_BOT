@@ -1,0 +1,24 @@
+# Environment variables
+.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Local configuration
+.python-version
+
+# Temporary/Nested git
+MEDI_BOT/
